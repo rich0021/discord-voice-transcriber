@@ -1,0 +1,6 @@
+py-cord>=2.4.0
+faster-whisper==1.0.3
+numpy
+requests
+ctranslate2
+PyNaCl
